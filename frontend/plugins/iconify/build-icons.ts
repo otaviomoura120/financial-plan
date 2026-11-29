@@ -121,7 +121,7 @@ const sources: BundleScriptConfig = {
 }
 
 // File to save bundle to
-const target = join(__dirname, 'icons.css')
+const target = join(import.meta.dirname, 'icons.css')
 
 /**
  * Do stuff!
